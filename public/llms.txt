@@ -1,0 +1,47 @@
+# Business — Generative Engine Optimization Map
+
+---
+
+## Pages
+
+### בית
+https://example.com
+רהיטים מעץ בהתאמה אישית שמספרים את הסיפור שלכם. פשוט נגרות מעצבת ומייצרת פריטי נגרות לפי הזמנה עם מיומנות, תשוקה ודיוק מושלם לכל בית.
+
+### שירותים
+https://example.com/services
+מסגרות, ארונות, שולחנות ועוד — שירותי נגרות לפי הזמנה המותאמים בדיוק לצרכים שלכם. גלו כיצד אנו הופכים כל רעיון לפריט עץ ייחודי ומושלם.
+
+### אודות
+https://example.com/about
+היכירו את האומנים שמאחורי פשוט נגרות — עסק נגרות עם לב גדול, ניסיון עשיר ואהבה אמיתית לעץ. כל פריט שיוצא מהסדנה שלנו נושא חתימה של מקצועיות ויצירתיות.
+
+### צור קשר
+https://example.com/contact
+יש לכם רעיון לרהיט מיוחד? צרו קשר עם פשוט נגרות עוד היום וקבלו ייעוץ אישי לעיצוב ויצור נגרות לפי הזמנה שיתאים בדיוק לחלל ולסגנון שלכם.
+
+## Legal & Policy
+
+### Privacy Policy
+https://example.com/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://example.com/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://example.com/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Business
+---
+
+# Additional Resources
+
+- **Sitemap**: https://example.com/sitemap.xml
+- **Robots.txt**: https://example.com/robots.txt
